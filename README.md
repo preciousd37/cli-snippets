@@ -1,0 +1,2 @@
+# cli-snippets
+Side project
